@@ -7,3 +7,5 @@ __pycache__/
 .env.*
 .DS_Store
 Thumbs.db
+creative-code-reels/her-garden/*.mp4
+creative-code-reels/her-garden/frames/

@@ -126,7 +126,7 @@ python render.py
   - macOS / Linux: `PORT=5174 python render.py`
 - **No dedicated GPU / black or stuck render?** In `render.py`, add `'--use-angle=swiftshader', '--enable-unsafe-swiftshader'` to the `chromium.launch(args=[...])` list.
 - **Resuming interrupted renders:** `render.py` skips frames already saved in `frames/`. Delete the `frames/` folder when you're done (or before re-rendering after making edits).
-- **Sharing on WhatsApp without losing quality:** send the MP4 as a **Document** instead of Media, or use a compressed `< 15 MB` copy (like `her-garden-whatsapp.mp4`).
+- **Sharing on WhatsApp without losing quality:** send the MP4 as a **Document** instead of Media, or compress an H.264 `yuv420p` copy under ~15 MB.
 
 ---
 
@@ -136,13 +136,6 @@ python render.py
 - **Stuttering or very slow in Chrome:** Add `&q=medium` or `&q=low` to the URL (for example `http://localhost:5173/?reel&code&q=low`).
 - **Port 5173 is busy:** Vite automatically picks another port (e.g. `5174`) — use the exact URL shown in your terminal.
 - **`vite build` / `npm install` shows `esbuild` script notice:** Harmless on most systems; Vite still builds and runs cleanly.
-- **Code editor file tabs hidden under the top traffic-light bar in live `npm run dev`:** `src/styles.css` defines a global `.bar { position: absolute; ... }` rule that also matches `#ed .bar` in `src/night/CodeEditor.jsx`. If you want the tab bar visible underneath the dots in live mode, add `position:relative;` to `#ed .bar` in `src/night/CodeEditor.jsx`.
-
----
-
-## Included Demo Videos
-
-This folder also includes two pre-rendered MP4 copies (`her-garden-demo-reel.mp4` ~84.6 MB and `her-garden-whatsapp.mp4` ~13.9 MB). If you only want the code, you can ignore or delete those MP4s locally after cloning.
 
 ---
 

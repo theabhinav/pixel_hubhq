@@ -63,7 +63,7 @@ const esc = (x) => x.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, 
 
 const CSS = `
 #ed{position:fixed;left:14px;right:14px;top:${SCENE_H + 6}px;height:300px;border-radius:12px;background:#0b0c10;border:1px solid rgba(255,255,255,.09);overflow:hidden;font-family:'JetBrains Mono',monospace;color:#fff}
-#ed .bar{height:28px;display:flex;align-items:center;gap:7px;padding:0 12px;background:#0f1015;border-bottom:1px solid rgba(255,255,255,.06)}
+#ed .bar{position:relative;justify-content:flex-start;height:28px;display:flex;align-items:center;gap:7px;padding:0 12px;background:#0f1015;border-bottom:1px solid rgba(255,255,255,.06)}
 #ed .bar i{width:9px;height:9px;border-radius:50%;display:block}
 #ed .bar span{margin-left:auto;font-size:10px;color:#6a6f84;letter-spacing:1px}
 #tabs{display:flex;height:28px;border-bottom:1px solid rgba(255,255,255,.06);font-size:11px;color:#5c6072}
