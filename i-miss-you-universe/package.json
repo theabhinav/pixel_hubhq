@@ -1,0 +1,6 @@
+{
+  "name": "i-miss-you-universe",
+  "private": true,
+  "description": "A tiny universe where every dot of the orbits is \"I miss you\". By @pixel_hubhq",
+  "scripts": { "start": "npx --yes serve -l 5173 ." }
+}

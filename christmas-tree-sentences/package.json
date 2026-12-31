@@ -1,0 +1,6 @@
+{
+  "name": "christmas-tree-sentences",
+  "private": true,
+  "description": "A Christmas tree written with \"Merry Christmas\" in many languages: every branch is one long sentence. By @pixel_hubhq",
+  "scripts": { "start": "npx --yes serve -l 5173 ." }
+}
